@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://rawmind.github.io/sitemap.xml
+Sitemap: https://rawmind.github.io/titl/sitemap.xml
